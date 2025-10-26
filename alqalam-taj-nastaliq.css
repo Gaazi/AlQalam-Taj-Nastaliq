@@ -1,8 +1,9 @@
 /* AlQalam_Taj_Nastaleeq */
 @font-face {
   font-family: "AlQalam-Taj-Nastaleeq";
-  src: url(https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2');
+  src: url('fonts/alqalam-taj-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2') format('woff2'),
+       url('https://unpkg.com/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2') format('woff2');
 }
   /* CSS Aplly */
 body {
