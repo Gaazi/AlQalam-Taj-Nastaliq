@@ -1,18 +1,19 @@
-/* AlQalam_Taj_Nastaleeq */
+/* AlQalam Taj Nastaliq — Web Font Stylesheet */
 @font-face {
   font-family: "AlQalam-Taj-Nastaleeq";
-  src: url(https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2) format('woff2');
-}
-  /* CSS Aplly */
-body {
-    font-family: "AlQalam-Taj-Nastaleeq";
-}
-.post-title {
-  font-family: "AlQalam-Taj-Nastaleeq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
+  src:
+       url('https://cdn.jsdelivr.net/npm/alqalam-taj-nastaliq/fonts/alqalam-taj-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/AlQalam-Taj-Nastaliq@main/fonts/alqalam-taj-nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.post-body {
-      font-family: "AlQalam-Taj-Nastaleeq", "JameelNooriNastaliq", "Mehr", "Nafees", "UrduKhushKhatiBook", "Jameel Khushkhat-LK", "Gulzar", "Noto Nastaliq Urdu", "Amiri";
-}   
-
+/* Recommended RTL starter classes */
+.urdu-text,
+.rtl-text {
+  font-family: "AlQalam-Taj-Nastaleeq", "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.2;
+}
